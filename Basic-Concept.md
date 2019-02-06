@@ -1,1 +1,0 @@
-![[First State]](https://i.imgur.com/petUeba.jpg)
